@@ -1,0 +1,14 @@
+{
+  "name": "@ever-guild/proof-runner-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.32.1",
+  "scripts": {
+    "build": "node -e \"const fs=require('node:fs'); fs.mkdirSync('dist', {recursive:true}); fs.writeFileSync('dist/index.js', 'export function add(a, b) { return a + b + 1; }');\"",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
